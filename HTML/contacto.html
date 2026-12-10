@@ -20,13 +20,25 @@
                 <fieldset id="fieldset-formularioDatosUsuario">
                     <legend>Datos de usuario</legend>
 
-                        <label for="nombreCompleto">Nombre completo: </label>
-                        <input name="nombreCompleto" id="nombreCompleto" type="text"><br><br>
+                        <label for="nombreCompleto">Nombre completo:</label>
+                        <input name="nombreCompleto" id="nombreCompleto" type="text" required>
 
-                        <label for="correo">Correo electronico: </label>
-                        <input name="correo" id="correo" type="email" placeholder="ejemplo@gmail.com"><br><br>
+                        <label for="correo">Correo electrónico:</label>
+                        <input name="correo" id="correo" type="email" placeholder="ejemplo@gmail.com" required>
 
-                        <laber for="opinion" id="opinion">¿Qué opinas de nuestra web?</label>
+                        <label for="telefono">Teléfono:</label>
+                        <input name="telefono" id="telefono" type="tel" placeholder="600 000 000">
+
+                        <label for="asunto">Asunto:</label>
+                        <select name="asunto" id="asunto" required>
+                            <option value="" hidden>Selecciona una opción</option>
+                            <option value="informacion">Solicitud de información</option>
+                            <option value="sugerencia">Sugerencia</option>
+                            <option value="problema">Problema con la web</option>
+                            <option value="colaboracion">Colaboración</option>
+                        </select>
+
+                        <label for="opinion">¿Qué opinas de nuestra web?</label>
                         <select name="opinion" id="opinion">
                             <option value="muyBuena">Muy buena</option>
                             <option value="buena">Buena</option>
@@ -34,21 +46,29 @@
                             <option value="mala">Mala</option>
                         </select>
 
+                        <span>Preferencia de contacto:</span>
+                        <div>
+                            <input type="radio" name="preferencia" id="preferenciaCorreo" value="correo" checked>
+                            <label for="preferenciaCorreo">Correo electrónico</label>
+                            <input type="radio" name="preferencia" id="preferenciaTelefono" value="telefono">
+                            <label for="preferenciaTelefono">Teléfono</label>
+                        </div>
+
                 </fieldset>
                         <div id="solicitudContacto">
-                            <label id="solicitudContacto" for="solicitudContacto">Cuerpo del mensaje:</label>
-                            <br>
-                            <center>
-                                <textarea id="solicitudContacto" style="width: 80%; height: 120px;"></textarea>
-                            </center>
+                            <label for="mensaje">Cuerpo del mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje" required></textarea>
+                            <label>
+                                <input type="checkbox" name="acepto" required>
+                                Acepto que puedan utilizar mis datos para responder a mi consulta
+                            </label>
                         </div>
-                        <div id="Botones" align="center">
-                            <button name="enviarInformacionRegistro">Enviar</button>
-                            <button name="limpiarInformacionRegistro">Limpiar</button>
+                        <div id="Botones">
+                            <button type="submit" name="enviarInformacionRegistro">Enviar</button>
+                            <button type="reset" name="limpiarInformacionRegistro">Limpiar</button>
                         </div>
                     
                 </fieldset>
-            </fieldset>
         </form>
     </main>
 </body>

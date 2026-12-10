@@ -1,28 +1,90 @@
 body {
-    font-family: Segoe UI;
+    font-family: "Segoe UI", sans-serif;
     margin: 0;
-    padding: 0;
-}
-form {
-    width: 100%;
-    display: flex;
-    justify-content: center;
+    padding: 20px;
+    background-color: white;
+    color: black;
 }
 header {
-    background-color: black;
-    color: white;
     padding: 10px;
     text-align: center;
-    margin-bottom: 20px;
+}
+form {
+    width: min(700px, 100%);
+    margin: 0 auto;
+}
+fieldset {
+    border: 1px solid #cfd5da;
+    border-radius: 8px;
+    background-color: white;
+}
+#fieldset-formularioSolicitudContacto {
+    padding: 20px;
+}
+#fieldset-formularioDatosUsuario {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 12px;
+    align-items: center;
+    padding: 20px;
+}
+legend {
+    padding: 0 8px;
+    font-weight: 600;
+}
+input,
+select,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid #aeb7bf;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: inherit;
+}
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #111;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.12);
+}
+#solicitudContacto {
+    margin-top: 18px;
+}
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+#solicitudContacto label {
+    display: block;
+    margin-top: 12px;
+}
+#Botones {
+    margin-top: 18px;
+    text-align: center;
 }
 button {
-    background-color: black;
+    background-color: #111;
     color: white;
     border: none;
+    border-radius: 5px;
     padding: 10px 20px;
     cursor: pointer;
     margin: 5px;
 }
-label {
-    margin-bottom: 10px;
+button[type="reset"] {
+    background-color: #697079;
+}
+button:hover {
+    opacity: 0.85;
+}
+@media (max-width: 600px) {
+    #fieldset-formularioDatosUsuario {
+        grid-template-columns: 1fr;
+    }
 }
